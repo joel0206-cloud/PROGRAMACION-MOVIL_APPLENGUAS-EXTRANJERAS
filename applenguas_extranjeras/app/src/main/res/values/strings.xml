@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">AppLenguas Extranjeras</string>
+    <string name="welcome_profesor">¡Bienvenido, Profesor!</string>
+    <string name="profesor_name">Nombre del Profesor</string>
+
+    <!-- Títulos de los Módulos -->
+    <string name="menu_profesores">Profesores</string>
+    <string name="menu_alumnos">Alumnos</string>
+    <string name="menu_cursos">Cursos</string>
+    <string name="menu_actividades">Actividades</string>
+    <string name="menu_entregas">Entregas</string>
+    <string name="menu_calificar">Calificar Entregas</string>
+    <string name="menu_reportes">Reportes</string>
+    <string name="menu_configuracion">Configuración</string>
+</resources>

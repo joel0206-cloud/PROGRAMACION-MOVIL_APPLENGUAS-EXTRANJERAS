@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:gravity="center_vertical"
+    android:background="?attr/selectableItemBackground">
+
+    <TextView
+        android:id="@+id/tvNombreItem"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Nombre"
+        android:textColor="#1A237E"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvDescItem"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Descripción"
+        android:textColor="#666666"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:paddingHorizontal="4dp" />
+
+    <LinearLayout
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/btnEditItem"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="#FFA000"
+            android:padding="6dp"
+            android:src="@android:drawable/ic_menu_edit"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.App.Circle"
+            app:tint="@color/white" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/btnDeleteItem"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="8dp"
+            android:background="#F44336"
+            android:padding="6dp"
+            android:src="@android:drawable/ic_menu_delete"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.App.Circle"
+            app:tint="@color/white" />
+    </LinearLayout>
+
+</LinearLayout>
